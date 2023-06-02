@@ -3,7 +3,7 @@ This plugin allows you to add more warden objectives, beyond your imagination.
 It works analogously as the unfinished vanilla `ChainedObjective`. 
 
 ***
-# Implemented objectives:
+# Implemented objectives / tweaks:
 
 Currently, the following objectives are supported and _extended_:
 
@@ -24,6 +24,12 @@ What's more:
 * Add `Chained Puzzle` to verification round (verification won't start without completing the scan).
 * Execute warden events on verification round.
 * Execute warden events on uplink start, end.
+
+## Modify terminal position.
+Get rid of nightmarish terminal marker seed reroll!
+Things to note:
+* You'll still have to roll your terminal to your desired area, or things would break.
+* You'll probably need to roll your `MarkerSeedOffset` to spawn desired terminal prefab.
 
 ***
 
