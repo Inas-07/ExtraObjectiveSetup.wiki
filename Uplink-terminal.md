@@ -1,1 +1,94 @@
-Wiki is still on the way.
+```
+{
+  // Terminal indexer; specify which terminal you want to setup with this uplink definition 
+  // (Indexing reactor terminal is also possible)
+  "DimensionIndex": "Reality",
+  "LayerType": "MainLayer",
+  "LocalIndex": "Zone_0",
+  "InstanceIndex": 0,
+
+  // so far this is kinda not working.
+  "DisplayUplinkWarning": true,
+
+  // Setup as corrupted uplink
+  "SetupAsCorruptedUplink": false,
+
+  // If to setup as corrupted uplink, specify the corrupted uplink receiver.
+  // Note: you cannot specify the terminal as sender and receiver in the meantime.
+  "CorruptedUplinkReceiver": {
+    "DimensionIndex": "Reality",
+    "LayerType": "MainLayer",
+    "LocalIndex": "Zone_0",
+    "InstanceIndex": 0
+  },
+
+  // Since we are not defining uplink objective via warden objective DB, the uplink address won't show up in the warden objective description,
+  // To remedy this, the uplink address is instead put into terminal log file. 
+  // Besides, uplink address could be set unrequired, in which by inputting uplink connect command, the uplink starts without checking the uplink address.
+  "UseUplinkAddress": true,
+  
+  // If uplink address is required, put the log file onto specified terminal.
+  "UplinkAddressLogPosition": {
+    "DimensionIndex": "Reality",
+    "LayerType": "MainLayer",
+    "LocalIndex": "Zone_0",
+    "InstanceIndex": 0
+  },
+
+  // Chained puzzle after uplink connect
+  "ChainedPuzzleToStartUplink": 0,
+
+  "NumberOfVerificationRounds": 1,
+
+  // time setting for uplink verification
+  // The default value is same as the setting in vanilla
+  // NOTE: do not specify negative value, or things will break.
+  "DefaultTimeSettings": {
+    "TimeToStartVerify": 5.0,
+    "TimeToCompleteVerify": 6.0,
+    "TimeToRestoreFromFail": 6.0
+  },
+
+  // uplink round customization
+  "RoundOverrides": [
+
+    {
+      // Round to override. Valid value: [0, NumberOfVerificationRounds), with 0 denoting the first round
+      "RoundIndex": -1,
+
+      // Chained puzzle that is required to complete, in order to start verification for this uplink round
+      // The chained puzzle will only be activated upon correct verification.
+      "ChainedPuzzleToEndRound": 0,
+
+      // Only work on corrupted uplink. 
+      // Build `ChainedPuzzleToEndRound` on either corrupted uplink sender or receiver
+      // Acceptable value: "SENDER", "RECEIVER",
+      // Default: "SENDER"
+      "BuildChainedPuzzleOn": "SENDER",
+
+      // Override the default time settings for this round
+      // If specified with negative value, the default time settings will be applied instead.
+      // If customization is not desired, simply remove this field.
+      "OverrideTimeSettings": {
+        "TimeToStartVerify": -1,
+        "TimeToCompleteVerify": -1,
+        "TimeToRestoreFromFail": -1
+      },
+
+      // Execute warden events on this verification round.
+      // IMPORTANT NOTE: `Trigger` is required!
+      // `Trigger`: 1 - events to be executed upon the beginning of this verification round
+      // `Trigger`: 2 - events to be executed after inputting the correct verification code.
+      "EventsOnRound": []
+    }
+  ],
+
+  // Events to be executed when uplink sequence starts
+  "EventsOnCommence": [],
+
+  // Events to be executed when uplink sequence end
+  "EventsOnComplete": []
+}
+```
+
+In addition: Use the warden event to start / stop uplink enemy waves.
