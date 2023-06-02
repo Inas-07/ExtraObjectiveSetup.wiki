@@ -2,6 +2,9 @@ This plugin allows you to add more warden objectives, beyond your imagination.
 
 It works analogously as the unfinished vanilla `ChainedObjective`. 
 
+Find documentation for each objective setup here
+----------------------------------------------------------------------------------->>>>>>>>>>>>>>>>
+
 ***
 # Implemented objectives / tweaks:
 
