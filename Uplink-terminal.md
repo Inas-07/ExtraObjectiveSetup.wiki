@@ -14,7 +14,7 @@
   "SetupAsCorruptedUplink": false,
 
   // If to setup as corrupted uplink, specify the corrupted uplink receiver.
-  // Note: you cannot specify the terminal as sender and receiver in the meantime.
+  // Note: you cannot specify a terminal both as sender and receiver in the meantime.
   "CorruptedUplinkReceiver": {
     "DimensionIndex": "Reality",
     "LayerType": "MainLayer",
