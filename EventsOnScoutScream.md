@@ -9,6 +9,7 @@
   // Default value: `false`. 
   // I usually set it to `true` and instead use warden events to spawn scout waves, which grants me more flexibility.
   "SuppressVanillaScoutWave": false, 
+
   "EventsOnScoutScream": [
      // warden events to execute
   ]
