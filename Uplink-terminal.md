@@ -1,3 +1,50 @@
+# Text Datablock for uplink address text (Optional).
+```
+{
+    "SkipLocalization": false,
+    "MachineTranslation": false,
+    "English": "Available uplink address for TERMINAL_{0}: {1}",
+    "Description": "",
+    "CharacterMetaData": 5,
+
+    // add translation as you like
+
+    "Chinese_Simplified": {
+        "Translation": "终端TERMINAL_{0}可用的UPLINK链路地址：{1}",
+        "ShouldTranslate": false
+    },
+    "ExportVersion": 1,
+    "ImportVersion": 1,
+    "name": "InGame.UplinkTerminal.UplinkAddrLog", // do not change name of the block
+    "internalEnabled": true,
+    "persistentID":  // assign a unique id to this block
+},
+```
+
+# Text Datablock for displaying uplink alarm text on uplink terminal (Optional).
+```
+{
+    "SkipLocalization": false,
+    "MachineTranslation": false,
+    "English": "Uplink Verification: <color=orange>Security Scan</color> required to progress!!",
+    "Description": "",
+    "CharacterMetaData": 5,
+
+    // add translation as you like
+
+    "Chinese_Simplified": {
+        "Translation": "上行链路验证：需要完成<color=orange>安全扫描</color>!!",
+        "ShouldTranslate": false
+    },
+    "ExportVersion": 1,
+    "ImportVersion": 1,
+    "name": "InGame.UplinkTerminal.ScanRequiredToProgress", // do not change name of the block
+    "internalEnabled": true,
+    "persistentID": // assign a unique id to this block
+}
+```
+
+# Full Template / explanation
 ```
 {
   // Terminal indexer; specify which terminal you want to setup with this uplink definition 
@@ -92,3 +139,4 @@
 ```
 
 In addition: Use the warden event to start / stop uplink enemy waves.
+
