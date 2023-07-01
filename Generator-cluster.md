@@ -10,7 +10,9 @@
 
   "EventsOnInsertCell": [
     [], // events on first generator powered up
-    [] // events on second generator powered up
+    [], // events on second generator powered up
+    []  // etc. 
+    
   ],
 
   // Chained puzzle to activate on all generators powered up
