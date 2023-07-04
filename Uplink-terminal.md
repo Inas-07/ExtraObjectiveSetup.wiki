@@ -1,3 +1,11 @@
+Setup uplink terminal with `any` of the terminals in level, with `different` uplink definitions.
+
+What's more:
+* Customize time required for uplink verification for `each round`.
+* Add `Chained Puzzle` to verification round (verification won't start without completing the scan).
+* Execute warden events on verification round.
+* Execute warden events on uplink start, end.
+
 # Text Datablock for uplink address text (Optional).
 ```
 {
