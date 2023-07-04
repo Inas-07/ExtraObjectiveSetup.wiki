@@ -1,4 +1,5 @@
 Setup HSU activator, execute events on activation, and optionally, activating _Chained Puzzle_ on activation, in order to extract the item! 
+
 For example: `R4C1` datasphere injection, `R3D1` neonate awakening, `R5B3` unsealer.
 
 ```
