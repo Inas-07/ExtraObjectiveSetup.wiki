@@ -1,3 +1,5 @@
+Allows you to insert power cell into any individual power generator, and trigger warden events!
+
 ```
 {
   // Power generator identifier.
