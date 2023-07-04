@@ -17,15 +17,9 @@ Setup generator cluster without WardenObjectiveDB definition.
 
 ## Activate small HSU.
 Setup HSU activator, execute events on activation, and optionally, activating _Chained Puzzle_ on activation, in order to extract the item! 
-For example: `R4C1` datasphere injection, `R3D1` neonate awakening, `R5B3` unsealer.
 
 ## Uplink terminal (including corrupted uplink).
 Setup uplink terminal with `any` of the terminals in level, with `different` uplink definitions.
-What's more:
-* Customize time required for uplink verification for `each round`.
-* Add `Chained Puzzle` to verification round (verification won't start without completing the scan).
-* Execute warden events on verification round.
-* Execute warden events on uplink start, end.
 
 ## Modify terminal position.
 Get rid of nightmarish terminal marker seed reroll!
@@ -34,13 +28,8 @@ Things to note:
 * You'll probably need to roll your `MarkerSeedOffset` to spawn desired terminal prefab.
 
 ## Events On Zone Scout Scream.
-Works analogously as the corresponding feature in `EEC`.
-* Allows you to execute warden events when scout is alerted.
-* Suppresses vanilla scout wave, to further customize scout waves, per zone, via `SpawnEnemyWave` events.
 
 ## Events On Zone Boss Death.
-Works analogously as the corresponding feature in `EEC`.
-* Allows you to execute warden events when certain _hibernate_ enemies in zone are killed.
 
 ***
 
