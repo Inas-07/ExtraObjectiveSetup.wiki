@@ -1,3 +1,5 @@
+Setup generator cluster without WardenObjectiveDB definition.
+
 ```
 {
   // Generator cluster indexer
