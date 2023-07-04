@@ -1,3 +1,6 @@
+Works analogously as the corresponding feature in `EEC`.
+* Allows you to execute warden events when certain _hibernate_ enemies in zone are killed.
+
 ```
 {
   // apply this events on boss death setting to a specific zone.
