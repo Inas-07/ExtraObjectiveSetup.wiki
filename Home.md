@@ -33,6 +33,15 @@ Things to note:
 * You'll still have to roll your terminal to your desired area, or things would break.
 * You'll probably need to roll your `MarkerSeedOffset` to spawn desired terminal prefab.
 
+## Events On Zone Scout Scream.
+Works analogously as the corresponding feature in `EEC`.
+* Allows you to execute warden events when scout is alerted.
+* Suppresses vanilla scout wave, to further customize scout waves, per zone, via `SpawnEnemyWave` events.
+
+## Events On Zone Boss Death.
+Works analogously as the corresponding feature in `EEC`.
+* Allows you to execute warden events when certain _hibernate_ enemies in zone are killed.
+
 ***
 
 On the other hand, the following objectives `WON'T` be implemented:
