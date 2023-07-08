@@ -13,9 +13,12 @@ Works analogously as the corresponding feature in `EEC`.
   "ApplyToHibernate": true, 
 
   // How many bosses would you like to apply the death events to.
-  // BEST PRACTICE: Drop this field, or leave it to its default value, to make events simply applied to all hibernate bosses spawned in the zone.
+  // In most scenarios: Simply drop this field, or leave it to its default value, 
+  //                    to make events simply applied to all hibernate bosses spawned in the zone, 
+  //                    which should satisfy most level designs.
   // This is an advanced option: Death events will be RANDOMLY applied to hibernate bosses, 
   //                             depending on their spawning order, which might lead to issues that are too long to write it down here.
+  //                             Take more care to this option, if you want to use it.
   // Default value: 2147483647, (by which, means 'unlimited')
   "ApplyToHibernateCount": 2147483647, 
    
