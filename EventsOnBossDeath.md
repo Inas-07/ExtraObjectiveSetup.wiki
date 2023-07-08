@@ -22,7 +22,7 @@ Works analogously as the corresponding feature in `EEC`.
   // Default value: 2147483647, (by which, means 'unlimited')
   "ApplyToHibernateCount": 2147483647, 
    
-  // Apply the events to hibernate bosses spawned in zone.
+  // Apply the events to wave bosses spawned in zone.
   // Default: false
   "ApplyToWave": false,
 
