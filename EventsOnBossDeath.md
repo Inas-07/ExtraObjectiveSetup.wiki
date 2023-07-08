@@ -30,8 +30,8 @@ Works analogously as the corresponding feature in `EEC`.
   // This is an advanced option: With `ApplyToWave` set to true and set `ApplyToWaveCount` to a proper number, 
   //                             and using `ExtraSurvivalWaveSettings` to spawn wave bosses to the exact zone,
   //                             you will be able to create some interesting scenarios.
-  // HOWEVER: If another wave, which spawns bosses, and spawned one in the zone by chance, unintended;
-  //          Then when the boss got killed, BossDeathEvents will be executed, which is in breach of your level design
+  // HOWEVER: If another wave, which spawns bosses, spawned one in the zone, by chance, unintended;
+  //          Then when the boss got killed, BossDeathEvents will be executed, which could be in breach of your level design
   // BEST PRACTICE: Take more care when using this feature. :)
   // Default value: 2147483647, (by which, means 'unlimited')
   "ApplyToWaveCount": 2147483647,
