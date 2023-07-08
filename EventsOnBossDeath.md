@@ -1,8 +1,7 @@
 Works analogously as the corresponding feature in `EEC`.
 * Allows you to execute warden events when certain enemies in zone are killed.
 * Boss death events will, by default, only be applied to __hibernate__ enemies spawned in the zone. 
-* ___Advanced options___ for you to apply the events also to wave bosses, and some tweaks. __HOWEVER__, it's a kinda dangerous behavior, and thus requires you to take more care on your level design!!
-
+* ___Advanced options___ for you to apply the events also to wave bosses, and some tweaks. __HOWEVER__, configing them could be kinda dangerous, and demands you to take more care!!
 
 ## 2023.07.08 update
 * Updated advanced options: `ApplyToHibernate`, `ApplyToWave`.
