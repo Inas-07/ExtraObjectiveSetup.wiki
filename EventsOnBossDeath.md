@@ -1,5 +1,5 @@
 Works analogously as the corresponding feature in `EEC`.
-* Allows you to execute warden events when certain _hibernate_ enemies in zone are killed.
+* Allows you to execute warden events when certain enemies in zone are killed.
 
 ```
 {
