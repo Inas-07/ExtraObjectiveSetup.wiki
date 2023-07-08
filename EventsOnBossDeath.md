@@ -12,7 +12,7 @@ Works analogously as the corresponding feature in `EEC`.
   // Default: true
   "ApplyToHibernate": true, 
 
-  // How many bosses would you like to apply the death events to.
+  // How many hibernate bosses would you like to apply the death events to.
   // In most scenarios: Simply drop this field, or leave it to its default value, 
   //                    to make events simply applied to all hibernate bosses spawned in the zone, 
   //                    which should satisfy most level designs.
@@ -26,7 +26,7 @@ Works analogously as the corresponding feature in `EEC`.
   // Default: false
   "ApplyToWave": false,
 
-  // How many bosses would you like to apply the death events to. 
+  // How many wave bosses would you like to apply the death events to. 
   // This is an advanced option: With `ApplyToWave` set to true and set `ApplyToWaveCount` to a proper number, 
   //                             and using `ExtraSurvivalWaveSettings` to spawn wave bosses to the exact zone,
   //                             you will be able to create some interesting scenarios.
