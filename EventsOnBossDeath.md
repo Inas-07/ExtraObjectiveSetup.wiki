@@ -8,6 +8,25 @@ Works analogously as the corresponding feature in `EEC`.
   "LayerType": "MainLayer",
   "LocalIndex": "Zone_0",
 
+  // Apply the events to hibernate bosses spawned in zone.
+  // Default: true
+  "ApplyToHibernate": true, 
+
+  // How many bosses would you like to apply the death events to.
+  // BEST PRACTICE: Drop this field, or leave it to its default value, to make events simply applied to all hibernate bosses spawned in the zone.
+  // This is an advanced option: Death events will be RANDOMLY applied to hibernate bosses, 
+  //                             given their spawning order, which might lead to issues that is too long to write it down here.
+  // Default value: 2147483647, (by which, means 'unlimited')
+  "ApplyToHibernateCount": 2147483647, 
+   
+  // Apply the events to hibernate bosses spawned in zone.
+  // Default: false
+  "ApplyToWave": false,
+
+  // How many bosses would you like to apply the death events to. 
+  // Default value: 2147483647, (by which, means 'unlimited')
+  "ApplyToWaveCount": 2147483647,
+
   // Enemy id (persistentID in EnemyDataBlock) of bosses.
   // Theoretically speaking, you can add id of strikers to create chaos :)
   // Default value: set to vanilla tank, birther, boss birther
