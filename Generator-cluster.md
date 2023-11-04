@@ -1,5 +1,7 @@
 Setup generator cluster without WardenObjectiveDB definition.
 
+BAD NEWS: you'll still have to spawn a GenCluster, by the nightmarish seed-rerolling ;\
+
 ```
 {
   // Generator cluster indexer
