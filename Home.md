@@ -9,7 +9,7 @@ Find documentation for each objective setup here--------------------------------
 Implemented objectives / tweaks:
 
 # Tweaks:
-## [ Modify terminal position ]
+## [ Modify Terminal Position ]
 Get rid of nightmarish terminal marker seed reroll!
 
 ## [ Events On Zone Scout Scream ]
@@ -21,7 +21,7 @@ Execute Warden events when a specified enemy (mostly a boss) is killed.
 ## Extra Expedition Settings
 Further customize your level in the following aspects
 
-### [ Ban gears ]
+### [ Ban Gears ]
 Specify allowed, banned gears for each level. You can ban specific tools (biotracker, c-foamer etc..) as well.
 
 ### [ Generator Group ]
