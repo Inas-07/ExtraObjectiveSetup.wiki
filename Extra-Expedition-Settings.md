@@ -1,7 +1,7 @@
 # Currently we have the following features implemented:
 * Specify allowed gears for a specific level.
 * Associate multiple individual generators, making them work as a single Generator Cluster.
-  This is pretty useful when you want to use a geomorph without a generator cluster marker, or to build a (logical) Generator Cluster with generators separated.
+  > This is pretty useful when you want to use a geomorph without a generator cluster marker, or to build a (logical) Generator Cluster with generators separated.
 * Persistent EMP (Define EMP-ed regions) in a level.
 
 ***
