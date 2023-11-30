@@ -9,7 +9,7 @@ Find documentation for each objective setup here--------------------------------
 Implemented objectives / tweaks:
 
 # Tweaks:
-## Modify terminal position.
+## [Modify terminal position].
 Get rid of nightmarish terminal marker seed reroll!
 
 ## Events On Zone Scout Scream.
