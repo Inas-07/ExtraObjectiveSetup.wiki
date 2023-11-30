@@ -3,7 +3,7 @@
 * Associate multiple individual generators, making them work as a single Generator Cluster.
   > This is pretty useful when you want to use a geomorph without a generator cluster marker, or to build a (logical) Generator Cluster with generators separated.
 * Persistent EMP (Define EMP-ed regions) in a level.
-
+  > NOTE: implements are based on `EEC.CustomAbility.EMP` in `EEC` (https://github.com/GTFO-Modding/ExtraEnemyCustomization/tree/master/ExtraEnemyCustomization/CustomAbilities/EMP).
 ***
 # Predefined EMP event
 ## EMP Instant Shock
