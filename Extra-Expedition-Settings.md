@@ -67,8 +67,8 @@ Turn on/off pEMP.
   },
 
 
-  // Associate multiple individual generator groups, 
-  // and make them function like a Generator Cluster.
+  // Associate multiple individual generators into group(s), 
+  // and make them function like Generator Cluster(s).
   "GeneratorGroups": [
     { // Define a generator group
       "Generators": [
