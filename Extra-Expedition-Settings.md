@@ -23,7 +23,7 @@ All EMP-able targets will be EMP-ed if being in the specified range.
     "z": 0.0
   },
 
-  "FogTransitionDuration": 16.0, // range of this EMP shock\
+  "FogTransitionDuration": 16.0, // range of this EMP shock
 
   "Duration": 16.0 // EMP effect duration 
 },
@@ -68,7 +68,7 @@ Turn on/off pEMP.
 
 
   // Associate multiple individual generators into group(s), 
-  // and make them function like Generator Cluster(s).
+  // and make these groups function like Generator Cluster(s).
   "GeneratorGroups": [
     { // Define a generator group
       "Generators": [
