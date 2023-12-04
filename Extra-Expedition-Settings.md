@@ -101,7 +101,7 @@ Turn on/off pEMP.
         [ // etc...
 
         ]
-      ],
+      ]
     } // end of a Generator Group Definition
   ], // end of all Generator Groups Definition
 
