@@ -27,11 +27,6 @@ Specify allowed, banned gears for each level. You can ban specific tools (biotra
 ### [ Generator Group ]
 Associate Individual Generators () into a group, making them logically function as a Generator Cluster.
 
-### [ EMP, Persistent EMP ]
-Make EMPAbility in `EEC` Warden-Event-based. Create constantly-EMP-ed regions.
-View more in __Extra Expedition Settings__ -------------------->>>>>>>>>>
-
-
 ***
 
 
