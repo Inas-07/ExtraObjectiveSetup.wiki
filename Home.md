@@ -43,6 +43,9 @@ Setup HSU activator, execute events on activation, and optionally, activating _C
 ## [ Uplink terminal (including corrupted uplink) ]
 Setup uplink terminal with `any` of the terminals in level, with `different` uplink definitions.
 
+## [Objective Counter]
+Setup custom counter that you could increment, decrement. Warden events could be executed if the counter reached a certain number.
+
 ***
 
 On the other hand, the following objectives `WON'T` be implemented:
