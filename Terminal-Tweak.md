@@ -1,5 +1,5 @@
 For now this page only includes feature for:
-* For temrinal command with command rule 'Normal', reset the chained puzzle attached to it every time the command being executed.
+* For terminal command with command rule 'Normal', reset the chained puzzle attached to it every time the command being executed.
 
 ## Template with explanation
 ```
@@ -29,3 +29,6 @@ For now this page only includes feature for:
 }
 
 ```
+
+TODO:
+* Randomize puzzle position on reset (reset position without state-sync leads to desync).
