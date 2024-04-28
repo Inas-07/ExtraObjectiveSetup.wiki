@@ -30,5 +30,5 @@ For now this page only includes feature for:
 
 ```
 
-TODO:
+### TODO:
 * Randomize puzzle position on reset (reset position without state-sync leads to desync).
