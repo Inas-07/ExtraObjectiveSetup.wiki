@@ -1,7 +1,6 @@
 For now this page only includes feature for:
-* making terminal puzzle repeatable.
+* For temrinal command with command rule 'Normal', reset the chained puzzle attached to it every time the command being executed.
 
- 
 ## Template with explanation
 ```
 {
