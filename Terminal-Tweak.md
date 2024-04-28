@@ -1,3 +1,7 @@
+For now this page only includes feature for:
+* making terminal puzzle repeatable.
+
+ 
 ## Template with explanation
 ```
 {
