@@ -25,7 +25,7 @@ What's more:
     "ImportVersion": 1,
     "name": "InGame.UplinkTerminal.UplinkAddrLog", // do not change name of the block
     "internalEnabled": true,
-    "persistentID":  // assign a unique id to this block
+    "persistentID": 0 // assign a unique id to this block
 },
 ```
 
@@ -48,7 +48,7 @@ What's more:
     "ImportVersion": 1,
     "name": "InGame.UplinkTerminal.ScanRequiredToProgress", // do not change name of the block
     "internalEnabled": true,
-    "persistentID": // assign a unique id to this block
+    "persistentID": 0 // assign a unique id to this block
 }
 ```
 
