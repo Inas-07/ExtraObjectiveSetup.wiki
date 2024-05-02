@@ -17,9 +17,11 @@ For example: `R4C1` datasphere injection, `R3D1` neonate awakening, `R5B3` unsea
   // ItemID in `ItemDatablock`. Item received by this HSU activator.  
   // NOTE: This specifies which type of item will this HSU activator receives but won't spawn the item. 
   //       You need to spawn the item yourself in your level.
+  //       Not all items are acceptable, for example, HSUActivator does not accept sedative-case.
   "ItemFromStart": 0,
 
   // ItemID in `ItemDatablock`. Item to be extracted from this HSU activator.
+  // Must be set to a valid item.
   "ItemAfterActivation": 0,
 
   // If set to true, automatically register the extracted item to the level extraction scan.
