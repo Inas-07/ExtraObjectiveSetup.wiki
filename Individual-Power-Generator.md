@@ -21,7 +21,7 @@ Allows you to insert power cell into any individual power generator, and trigger
   // Change the position and rotation of this power cell. 
   // If you don't want to change it, simply remove the fields, or leave them to be all 0.0
   // Note: you'll still have to roll your Generator to your desired area in level layout,
-  //       after which you could move it to the wanted position, precisely.
+  //       after which you could move it to desired precise position.
   "Position": {
     "x": 0,
     "y": 0,
