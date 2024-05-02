@@ -19,7 +19,7 @@ BAD NEWS: you'll still have to spawn a GenCluster, by the nightmarish seed-rerol
     
   ],
 
-  // Chained puzzle to activate on all generators powered up
+  // Chained puzzle to activate upon all generators being powered up
   "EndSequenceChainedPuzzle": 0,
 
   // events on solving the chained puzzle.
