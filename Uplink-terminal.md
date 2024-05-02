@@ -56,7 +56,7 @@ What's more:
 ```
 {
   // Terminal indexer; specify which terminal you want to setup with this uplink definition 
-  // (Indexing reactor terminal is also possible)
+  // (Indexing Security door terminal, reactor terminal is also possible)
   "DimensionIndex": "Reality",
   "LayerType": "MainLayer",
   "LocalIndex": "Zone_0",
@@ -111,7 +111,7 @@ What's more:
       // Round to override. Valid value: [0, NumberOfVerificationRounds), with 0 denoting the first round
       "RoundIndex": -1,
 
-      // Chained puzzle that is required to complete, in order to start verification for this uplink round
+      // Chained puzzle that is required to complete, in order to proceed to next uplink round
       // The chained puzzle will only be activated upon correct verification.
       "ChainedPuzzleToEndRound": 0,
 
@@ -146,5 +146,5 @@ What's more:
 }
 ```
 
-In addition: Use the warden event to start / stop uplink enemy waves.
+In addition: Use warden event to start / stop uplink enemy waves.
 
