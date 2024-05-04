@@ -31,11 +31,12 @@ Toggle terminal availability.
   "Count": 0, // terminal index
 
   "Enabled": true // true: terminal goes to normal state,
-                  // false: terminal goes down
+                  // false: terminal goes down, will be unusable
 }
 ```
 
 If a terminal is set to go down, it will look like this:
+
 ![](https://github.com/Inas-07/ExtraObjectiveSetup/blob/main/thunderstore/images/terminal_goes_down.png)
 
 ### TERM_Command enum list
