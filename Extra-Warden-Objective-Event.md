@@ -1,4 +1,4 @@
-## SetTerminalCommand
+## Set Terminal Command
 Toggle terminal command visibility.
 
 ```
