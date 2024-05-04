@@ -35,6 +35,8 @@ Toggle terminal availability.
 }
 ```
 
+If a terminal is set to go down, it will look like this:
+![](https://github.com/Inas-07/ExtraObjectiveSetup/blob/main/thunderstore/images/terminal_goes_down.png)
 
 ### TERM_Command enum list
 
