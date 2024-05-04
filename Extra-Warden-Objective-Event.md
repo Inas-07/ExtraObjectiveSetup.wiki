@@ -18,6 +18,24 @@ Toggle terminal command visibility.
 }
 ```
 
+## Toggle Terminal State
+Toggle terminal availability.
+```
+{
+  "Type": 601,
+
+  // terminal indexer
+  "DimensionIndex": 0,
+  "Layer": 0,
+  "LocalIndex": 0,
+  "Count": 0, // terminal index
+
+  "Enabled": true // true: terminal goes to normal state,
+                  // false: terminal goes down
+}
+```
+
+
 ### TERM_Command enum list
 
 For convenience I copy-pasted it here. They are all acceptable value for `"TerminalCommand"` in the event.
